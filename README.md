@@ -13,7 +13,7 @@ My study repo for **MATH 1550H (Introduction to Probability)**, Trent University
 | Expectation and variance | Moments, moment generating functions |
 | Named distributions | Uniform, Bernoulli and Binomial distributions and their densities |
 
-## Course materials (not my work)
+## Course materials 
 
 Textbook, instructor slides, practice sheets and past tests, kept here as a study reference. See [course-materials/README.md](course-materials/README.md) for the full index and attribution.
 
@@ -37,7 +37,3 @@ course-materials/
   Seminars/       practice sheets
   Tests/          past tests
 ```
-
-## Licensing
-
-Everything in this repository belongs to its original authors. I claim no ownership of it and no license is granted. If you are an owner and want a file removed, open an issue and I will take it down.
